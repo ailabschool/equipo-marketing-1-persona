@@ -116,6 +116,18 @@ Corre todo, conectado a tu CRM, tu calendario y tus canales. Sus instrucciones e
 | `/marketing-status` | El tablero del día en 5 números. |
 | `/pagina-de-la-manana` | Una sola página: qué funcionó, qué se agendó y qué sigue. |
 | `/cierre-semanal` | Mide la semana y deja el encargo de la siguiente. |
+| `/dia` | Rutina diaria: comentarios, mensajes, leads, citas y recordatorios. |
+| `/auditoria` | Diagnóstico inicial: qué funciona, qué falta, por dónde empezar. |
+| `/lanzamiento` | Campaña de 7 a 14 días para una promoción o fecha especial. |
+| `/ingenieria-inversa` | Desarma un video de referencia y lo adapta a tu negocio. |
+
+## Las 20 skills
+
+Los agentes son el **quién**; las skills son el **cómo**. Cada agente trae precargado su método: ganchos, guion, carrusel, copy, voz de marca, tendencias, audiencia, palabras clave, correo, secuencias, imán de leads, respuestas, leads y citas, brief creativo, revisión de calidad, métricas, ingeniería inversa, calendario, reciclaje y manejo de quejas. Catálogo completo en [`SKILLS.md`](SKILLS.md).
+
+## Los 7 flujos
+
+Ciclo semanal · vida de una pieza · de comentario a respuesta · de lead a venta · palabra clave a cita · pase a humano · ciclo de análisis. Dibujados en [`docs/FLUJOS.md`](docs/FLUJOS.md).
 
 ## Lo que ves cada mañana
 

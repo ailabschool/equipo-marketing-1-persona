@@ -2,57 +2,86 @@
 
 **36 agentes de IA en 7 áreas, orquestados por Claude Code. Tú solo apruebas.**
 
-Este es el sistema del video de [AI Lab School](https://www.instagram.com/ai_lab_school/): el plano completo y los archivos para montarlo en tu negocio.
+Este es el sistema del video de [AI Lab School](https://www.instagram.com/ai_lab_school/): el plano completo y todo lo necesario para montarlo en tu negocio, sin programar.
 
 ![Plano del sistema](docs/plano.png)
 
-## Qué hay aquí
+## Qué incluye
 
-| Carpeta o archivo | Qué es |
-|---|---|
-| [`PLANO.md`](PLANO.md) | El plano completo: los 36 agentes, qué hace cada uno y con qué herramienta. **Empieza aquí.** |
-| [`CLAUDE.md`](CLAUDE.md) | Las instrucciones del orquestador (el agente 36). |
-| `.claude/agents/` | Los 35 agentes, uno por archivo. |
-| `.claude/commands/` | Los 6 comandos: `/instalar`, `/semana`, `/aprobar`, `/marketing-status`, `/pagina-de-la-manana`, `/cierre-semanal`. |
-| `conocimiento/` | 24 archivos con lo que tu negocio es: voz, oferta, reglas, audiencia, contenido, cumplimiento y reportes. Vienen llenos con una pastelería de ejemplo. |
-| `registro/` | El sistema de registro: calendario, aprobaciones, leads, ventas, métricas, comentarios y bitácora. |
-| `trabajo/` | Donde los agentes dejan lo que producen. |
+| | Cuántos | Dónde | Qué es |
+|---|---|---|---|
+| **Agentes** | 35 + orquestador | `.claude/agents/`, [`CLAUDE.md`](CLAUDE.md) | Quién hace cada trabajo. Ver [`PLANO.md`](PLANO.md) |
+| **Skills** | 20 | `.claude/skills/` | Cómo se hace bien cada trabajo. Ver [`SKILLS.md`](SKILLS.md) |
+| **Comandos** | 10 | `.claude/commands/` | Lo que tú escribes para arrancar un flujo |
+| **Flujos** | 7 | [`docs/FLUJOS.md`](docs/FLUJOS.md) | Quién trabaja, en qué orden y dónde decides tú |
+| **Conocimiento** | 24 archivos | `conocimiento/` | Lo que tu negocio es. Viene con una pastelería de ejemplo |
+| **Registro** | 7 archivos | `registro/` | Calendario, aprobaciones, leads, ventas, métricas, bitácora |
+| **Ejemplo completo** | 1 semana | [`ejemplos/semana-pasteleria/`](ejemplos/semana-pasteleria/README.md) | Cada entrega resuelta, de la investigación al cierre |
+| **Pruebas** | 12 casos | [`pruebas/casos.md`](pruebas/casos.md) | Para comprobar que se comporta como debe |
+
+## Empieza aquí
+
+1. **[Guía de inicio](docs/GUIA-DE-INICIO.md)** — de la descarga a tu primera semana aprobada.
+2. **[El plano completo](PLANO.md)** — los 36 agentes, qué hace cada uno y qué entrega.
+3. **[Una semana resuelta](ejemplos/semana-pasteleria/README.md)** — para ver el estándar antes de usarlo.
+
+```
+/instalar              ← una vez: entrevista de 15 minutos
+/auditoria             ← qué ya funciona y por dónde empezar
+/semana                ← cada lunes: investigar, escribir, producir
+/aprobar               ← tú decides pieza por pieza
+/dia                   ← cada día: comentarios, leads, citas
+/pagina-de-la-manana   ← qué funcionó, qué se agendó, qué sigue
+/cierre-semanal        ← cada viernes: más de, menos de, prueba
+/lanzamiento           ← campaña para una promoción o fecha
+/ingenieria-inversa    ← adapta un video que funcionó, sin copiarlo
+/marketing-status      ← el tablero en 5 números
+```
 
 ## Las 7 áreas
 
-1. **Investigación y contenido** — encuentra de qué hablar y lo escribe.
-2. **Estudio creativo** — imágenes, video y voz.
-3. **Distribución y comunidad** — publica lo aprobado y contesta comentarios.
-4. **Email y seguimiento** — newsletter, secuencias y recuperación.
-5. **Leads y citas** — capta, califica, agenda y recuerda.
-6. **Búsqueda y sitio web** — que te encuentren cuando te buscan.
-7. **El ciclo de análisis** — mide qué trajo dinero y lo regresa al contenido.
+| # | Área | Qué resuelve |
+|---|---|---|
+| 1 | Investigación y contenido | De qué hablar, y escribirlo |
+| 2 | Estudio creativo | Video, imagen, voz y la mesa de aprobación |
+| 3 | Distribución y comunidad | Publicar lo aprobado y contestar a la gente |
+| 4 | Email y seguimiento | Newsletter, secuencias, imán de leads |
+| 5 | Leads y citas | Captar, calificar, agendar, recordar, preparar el cobro |
+| 6 | Búsqueda y sitio web | Que te encuentren cuando te buscan |
+| 7 | El ciclo de análisis | Qué trajo dinero, y regresarlo al contenido |
 
-## Cómo empezar (sin saber programar)
+## Así fluye una semana
 
-Necesitas [Claude Code](https://claude.com/claude-code) (viene con los planes de pago de Claude).
+```mermaid
+flowchart LR
+    A["Investigar"] --> B["Escribir"] --> C["Producir"] --> D["TÚ APRUEBAS"]:::alto --> E["Publicar"] --> F["Atender"] --> G["Medir"]
+    G -- "más de · menos de · prueba" --> A
+    classDef alto fill:#FFE3E0,stroke:#FF2D2D,stroke-width:2px,color:#0B1F44
+```
 
-1. Arriba en esta página, botón verde **Code → Download ZIP**. Descomprime la carpeta.
-2. Abre esa carpeta con Claude Code.
-3. Escribe `/instalar` y contesta la entrevista (15 minutos). Con eso se llena `conocimiento/` con tu negocio.
-4. Escribe `/semana`. Los agentes investigan, escriben y preparan los creativos.
-5. Escribe `/aprobar`. Ves cada pieza y decides.
-6. Cada mañana: `/pagina-de-la-manana`. Cada viernes: `/cierre-semanal`.
-
-Si usas git: `git clone https://github.com/ailabschool/equipo-marketing-1-persona.git`
-
-## Qué esperar
-
-- **Desde el primer día funciona en modo archivos:** los agentes te dejan los posts, guiones, correos, respuestas y reportes escritos y ordenados, y tú los publicas. No necesitas conectar nada.
-- **Modo conectado:** si conectas tu CRM, tu calendario, tu correo o tus redes a Claude Code, los agentes pueden trabajar directo ahí. Las herramientas del plano (Notion, HubSpot, Canva, Higgsfield, ElevenLabs, WhatsApp, Instagram, TikTok, YouTube) son sugerencias: usa las que ya tengas.
-- **No es magia:** el sistema es tan bueno como lo que escribas en `conocimiento/`. Dedícale tiempo a esa entrevista.
-- **No hace falta montar las 7 áreas de golpe.** Empieza por la 1 y la 7 (investigar, escribir y medir) y ve sumando.
+Los 7 flujos completos están en [`docs/FLUJOS.md`](docs/FLUJOS.md).
 
 ## Las 3 reglas
 
-1. Es un ciclo, no un embudo.
-2. Nada se publica ni se envía hasta que tú lo apruebas.
-3. La IA mueve la información. Tú mueves la marca y el presupuesto.
+1. **Es un ciclo, no un embudo.**
+2. **Nada se publica ni se envía hasta que tú lo apruebas.**
+3. **La IA mueve la información. Tú mueves la marca y el presupuesto.**
+
+## Qué esperar (sin promesas)
+
+- **Funciona desde el primer día en modo archivos:** los agentes te dejan todo escrito y ordenado, y tú publicas. No hay que conectar nada.
+- **Modo conectado, cuando quieras:** [`docs/CONECTAR-HERRAMIENTAS.md`](docs/CONECTAR-HERRAMIENTAS.md). Las herramientas del plano son sugerencias.
+- **Es tan bueno como tu `conocimiento/`.** Dedícale tiempo a `/instalar`.
+- **No hay que montar todo de golpe:** [`docs/PLAN-30-DIAS.md`](docs/PLAN-30-DIAS.md).
+- **No garantiza resultados** ni se ha medido en negocios reales. Ordena el trabajo; tú decides.
+
+## Más guías
+
+- [Adaptar a tu giro](docs/ADAPTAR-A-TU-GIRO.md) · restaurante, estética, inmobiliaria, tienda en línea, consultoría, gimnasio, escuela
+- [Preguntas frecuentes](docs/PREGUNTAS-FRECUENTES.md)
+- [Glosario](docs/GLOSARIO.md)
+- [Cómo se hizo](docs/COMO-SE-HIZO.md) · los repositorios que estudiamos y qué patrón tomamos de cada uno
+- [Cambios](CHANGELOG.md) · [Cómo contribuir](CONTRIBUTING.md)
 
 ## ¿Quieres que lo montemos contigo?
 

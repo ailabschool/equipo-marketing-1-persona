@@ -16,6 +16,7 @@ Vas a instalar el Equipo de Marketing de 1 Persona para este negocio.
    - Qué cosas jamás se deben prometer o decir.
    - Cuánto puede gastar al mes en herramientas.
    - Qué respuestas pueden salir solas y cuáles quiere aprobar una por una.
-3. Escribe cada archivo de `conocimiento/` con sus respuestas y quita la marca «EJEMPLO». Lo que no haya contestado déjalo como «PENDIENTE», no lo inventes.
-4. Vacía los datos de ejemplo de `registro/` (deja solo los encabezados).
-5. Termina con un resumen: qué quedó completo, qué quedó pendiente y el siguiente paso (`/semana`).
+3. Con los textos que te dio, aplica la skill `voz-de-marca` (parte A) para llenar `conocimiento/voz/`.
+4. Escribe cada archivo de `conocimiento/` con sus respuestas y quita la marca «EJEMPLO». Lo que no haya contestado déjalo como «PENDIENTE», no lo inventes.
+5. Vacía los datos de ejemplo de `registro/` (deja solo los encabezados).
+6. Termina con un resumen: qué quedó completo, qué quedó pendiente y el siguiente paso (`/auditoria` o `/semana`).
